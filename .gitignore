@@ -1,0 +1,8 @@
+.claude/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+robocasa/
+robosuite/
+RoboCasa_Code/
