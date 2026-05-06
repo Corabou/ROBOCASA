@@ -1,0 +1,24 @@
+# Reference versions used for this submission.
+# robosuite and robocasa are pinned to specific commits from the project PDF.
+#
+# robosuite: pinned commit aaa8b9b214ce8e77e82926d677b4d61d55e577ab
+# robocasa:  pinned commit 0f59111531118148b3d9383ab2e3e28f66d324fd
+#
+# Below is what `pip freeze | grep -E …` showed at submission time.
+# These are *informational* — the canonical install path is the
+# pinned-commit clone-and-pip-install -e described in README.md §1.
+
+python==3.12.13
+torch==2.11.0+cu128            
+mujoco==3.3.1
+numpy==2.2.5
+stable-baselines3==2.8.0
+sb3-contrib==2.8.0             # provides TQC
+gymnasium==0.29.1
+
+# transitive but useful to know:
+imageio==2.37.3
+imageio-ffmpeg==0.6.0
+matplotlib==3.10.9
+tensorboard==2.20.0
+evdev-binary==1.9.3            # avoids building evdev from source on WSL
